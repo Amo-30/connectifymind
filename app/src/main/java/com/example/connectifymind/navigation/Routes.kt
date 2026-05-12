@@ -1,0 +1,17 @@
+package com.example.connectifymind.navigation
+
+const val ROUTE_SPLASH="splash"
+const val ROUTE_LOGIN="login"
+const val ROUTE_SIGNUP="signup"
+const val ROUTE_INTERESTSELECTION="interestselection"
+const val ROUTE_HOME="home"
+const val ROUTE_DISCOVERY="discovery"
+const val ROUTE_EVENT_DETAILS="event_details"
+const val ROUTE_CREATE_EVENT="create_event"
+const val ROUTE_PROFILE="profile"
+const val ROUTE_NOTIFICATIONS="notifications"
+const val ROUTE_CHAT="chat"
+const val ROUTE_LEADERBOARD="leaderboard"
+const val ROUTE_ADMIN_APPROVAL="admin_approval"
+const val ROUTE_ORGANISER_DASHBOARD="organiser_dashboard"
+const val ROUTE_ADMIN_DASHBOARD="admin_dashboard"

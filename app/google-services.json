@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "427713298639",
+    "project_id": "connectifymind",
+    "storage_bucket": "connectifymind.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:427713298639:android:536f927fc1c15280ef77ba",
+        "android_client_info": {
+          "package_name": "com.example.connectifymind"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFsFV30OTDafrEkGb-s2P2G6GBtHvzw7E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
